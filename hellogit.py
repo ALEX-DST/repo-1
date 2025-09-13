@@ -1,1 +1,1 @@
-print("Hola soy Alexito en la rama-alex")
+print("Somos Alex y Lucia trabajando juntos")
